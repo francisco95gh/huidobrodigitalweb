@@ -10,10 +10,31 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const siteUrl = "https://huidobrodigital.cl";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: site.brand,
   description: site.hero.subtitle,
+  alternates: { canonical: siteUrl },
   icons: { icon: site.logo.src },
+  openGraph: {
+    title: site.brand,
+    description: site.hero.subtitle,
+    url: siteUrl,
+    siteName: site.brand,
+    type: "website",
+    locale: "es_CL",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: site.brand,
+        type: "image/png",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
