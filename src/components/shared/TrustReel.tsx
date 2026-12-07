@@ -39,7 +39,7 @@ export function TrustReel({ sources, large = false }: { sources: string[]; large
     track.querySelectorAll(".trust-card").forEach((card) => {
       const cardBox = card.getBoundingClientRect();
       const center = cardBox.left + cardBox.width / 2;
-      const full = cardBox.width + GAP / 2;
+      const full = (cardBox.width + GAP) * 2;
       const fade = cardBox.width * 0.32;
       const past = Math.abs(center - mid) - full;
       const distance = past <= 0 ? 0 : Math.min(1, past / fade);

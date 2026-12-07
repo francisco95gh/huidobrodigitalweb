@@ -17,7 +17,7 @@ export function MobileTrust() {
         className={styles.background}
         style={{ objectFit: "cover" }}
       />
-      <h2 className={styles.frame} {...reveal(0)}>{site.trust.title}</h2>
+      <h2 {...reveal(0)}>{site.trust.title}</h2>
       <p className={styles.trustHint} {...reveal(1)}>{site.trust.hint}</p>
       <TrustReel sources={site.trust.clients} />
     </section>
