@@ -19,14 +19,8 @@ export function MobileHero() {
         <p {...reveal(2)}>{site.hero.subtitle}</p>
         <CtaButton href={links.agenda} className={styles.solid} {...reveal(3)}>
           <CalendarIcon className={styles.icon} />
-          {site.hero.cta}
+          Agenda una reunión conmigo
         </CtaButton>
-        <SectionCanvas
-          src={site.hero.video}
-          className={styles.heroVideo}
-          type="video/webm"
-          {...reveal(4)}
-        />
       </div>
     </section>
   );

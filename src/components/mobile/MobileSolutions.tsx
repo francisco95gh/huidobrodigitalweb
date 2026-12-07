@@ -19,11 +19,8 @@ export function MobileSolutions() {
         style={{ objectFit: "cover" }}
       />
       <div className={styles.frame}>
-      <div className={styles.center}>
-        <p className={styles.eyebrow} {...reveal(0)}>{site.solutions.eyebrow}</p>
-        <h2 {...reveal(1)}>{site.solutions.title}</h2>
-      </div>
-      <div className={styles.cardList}>
+        <h2 className={styles.solutionsTitle} {...reveal(0)}>{site.solutions.eyebrow}</h2>
+        <div className={styles.cardList}>
         {site.solutions.items.map((item, index) => (
           <div key={item.id} {...reveal(index + 2)}>
           <ProductDetail
