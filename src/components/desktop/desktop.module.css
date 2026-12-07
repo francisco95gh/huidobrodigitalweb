@@ -248,6 +248,16 @@
   text-align: center;
 }
 
+.trustHint {
+  position: relative;
+  z-index: 1;
+  margin: 0.65rem 0 0;
+  color: rgb(255 255 255 / 82%);
+  font-size: 1.2rem;
+  font-style: italic;
+  text-align: center;
+}
+
 .founder .frame {
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);

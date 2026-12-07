@@ -97,8 +97,9 @@ export const site = {
     ],
   },
   trust: {
-    title: "Han confiado en nosotros",
-    clients: [1, 2, 3, 4, 5, 6, 7].map((n) =>
+    title: "Clientes que han confiado en Huidobro Digital",
+    hint: "Desliza",
+    clients: [1, 2, 4, 5, 3, 6, 7].map((n) =>
       n === 2
         ? "/assets/_inbox/card%20cliente%202.webm?v=195330"
         : `/assets/_inbox/card%20cliente%20${n}.webm`,

@@ -23,6 +23,7 @@ export function TrustReel({ sources, large = false }: { sources: string[]; large
   const travel = useRef(0);
   const loop = useRef(0);
   const drag = useRef<number | null>(null);
+  const hold = useRef(0);
 
   const paint = () => {
     const track = trackRef.current;
@@ -64,7 +65,9 @@ export function TrustReel({ sources, large = false }: { sources: string[]; large
         : Math.min(availH * 0.94, availW * 0.9);
       const width = height * FRAME;
       cards.forEach((card, index) => {
-        const crop = CROPS[index % CROPS.length];
+        const source = sources[index % count];
+        const client = Number(source.match(/cliente%20(\d+)/)?.[1] ?? 1);
+        const crop = CROPS[(client - 1) % CROPS.length];
         const video = card.querySelector("video");
         if (!video) return;
         card.style.width = `${width}px`;
@@ -106,17 +109,29 @@ export function TrustReel({ sources, large = false }: { sources: string[]; large
     let frame = 0;
     let last = performance.now();
     const tick = (now: number) => {
-      if (onScreen && drag.current === null && !reduced) travel.current += SPEED * (now - last);
+      if (onScreen && drag.current === null && !reduced && now > hold.current) {
+        travel.current += SPEED * (now - last);
+      }
       last = now;
       paint();
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
 
+    const onWheel = (event: WheelEvent) => {
+      if (!large || Math.abs(event.deltaX) <= Math.abs(event.deltaY)) return;
+      event.preventDefault();
+      hold.current = performance.now() + 700;
+      travel.current += event.deltaX;
+      paint();
+    };
+    reel.addEventListener("wheel", onWheel, { passive: false });
+
     return () => {
       cancelAnimationFrame(frame);
       resize.disconnect();
       observer.disconnect();
+      reel.removeEventListener("wheel", onWheel);
     };
   }, [large, sources]);
 
