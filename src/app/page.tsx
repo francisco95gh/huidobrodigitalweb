@@ -1,21 +1,26 @@
 import { Suspense } from "react";
 import { headers } from "next/headers";
-import { redirect } from "next/navigation";
+import { DesktopSite } from "@/components/desktop/DesktopSite";
+import { MobileSite } from "@/components/mobile/MobileSite";
 
-async function DeviceRedirect() {
-  const requestHeaders = await headers();
+function isPhone(requestHeaders: Headers) {
+  const device = requestHeaders.get("x-device");
+  if (device === "mobile") return true;
+  if (device === "desktop") return false;
+  if (requestHeaders.get("sec-ch-ua-mobile") === "?1") return true;
   const agent = requestHeaders.get("user-agent") ?? "";
-  const phone =
-    requestHeaders.get("sec-ch-ua-mobile") === "?1" ||
-    /Android|iPhone|iPod|iPad|Mobile|IEMobile|Opera Mini/i.test(agent);
-  redirect(phone ? "/mobile" : "/desktop");
-  return null;
+  return /Android|iPhone|iPod|iPad|Mobile|IEMobile|Opera Mini/i.test(agent);
+}
+
+async function DeviceSite() {
+  const requestHeaders = await headers();
+  return isPhone(requestHeaders) ? <MobileSite /> : <DesktopSite />;
 }
 
 export default function Home() {
   return (
     <Suspense fallback={null}>
-      <DeviceRedirect />
+      <DeviceSite />
     </Suspense>
   );
 }

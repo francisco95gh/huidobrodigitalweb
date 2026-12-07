@@ -108,8 +108,8 @@
   display: block;
   flex: none;
   width: auto;
-  height: min(28svh, 220px);
-  max-width: 72%;
+  height: min(34svh, 268px);
+  max-width: 82%;
   margin: 1.5rem auto 0;
   object-fit: contain;
   background: transparent;

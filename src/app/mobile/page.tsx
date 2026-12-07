@@ -1,5 +1,5 @@
-import { MobileSite } from "@/components/mobile/MobileSite";
+import { redirect } from "next/navigation";
 
 export default function MobilePage() {
-  return <MobileSite />;
+  redirect("/");
 }

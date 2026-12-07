@@ -1,5 +1,5 @@
-import { DesktopSite } from "@/components/desktop/DesktopSite";
+import { redirect } from "next/navigation";
 
 export default function DesktopPage() {
-  return <DesktopSite />;
+  redirect("/");
 }
