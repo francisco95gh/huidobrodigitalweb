@@ -190,7 +190,15 @@
   letter-spacing: 0.16em;
 }
 
-.cardRow,
+.cardRow {
+  display: grid;
+  width: min(100%, 82rem);
+  margin: 3rem auto 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: 2.25rem;
+}
+
 .bubbleRow {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -202,6 +210,7 @@
 .card {
   display: block;
   width: 100%;
+  margin-inline: 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -211,6 +220,10 @@
 
 .card img {
   width: 100% !important;
+  height: auto;
+  aspect-ratio: 556 / 651;
+  object-fit: contain;
+  object-position: center bottom;
 }
 
 .card:hover {
