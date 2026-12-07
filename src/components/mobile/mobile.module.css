@@ -1,0 +1,312 @@
+.shell {
+  width: 100%;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 4rem;
+  border-bottom: 1px solid rgb(255 255 255 / 12%);
+  background: rgb(2 8 24 / 94%);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100%, 28rem);
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.logo {
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu {
+  position: fixed;
+  z-index: 15;
+  top: 0;
+  bottom: 0;
+  left: max(0px, calc(50% - 14rem));
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 28rem);
+  padding: 6rem 1.5rem 2rem;
+  background: #020818;
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  padding: 5.5rem 0 2.5rem;
+}
+
+.background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroCopy {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.heroVideo {
+  display: block;
+  width: min(72%, 260px);
+  height: auto;
+  margin: 1.5rem auto 0;
+  object-fit: contain;
+  background: transparent;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #2de4ff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.hero,
+.section,
+.trust {
+  scroll-margin-top: 4rem;
+}
+
+.hero h1 {
+  margin: 1rem 0 0;
+  color: #fff;
+  font-size: 2.35rem;
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero h1 + p {
+  margin-top: 1rem;
+}
+
+.hero p,
+.founder p {
+  color: rgb(255 255 255 / 78%);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.solid,
+.menuCta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.9rem 1rem;
+  color: #041018;
+  background: #2de4ff;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.solid {
+  margin-top: 1.5rem;
+}
+
+.menuCta {
+  margin-top: auto;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+  padding: 3.5rem 0;
+}
+
+.frame {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.section h2,
+.trust h2,
+.founder h2 {
+  margin: 0.6rem 0 0;
+  color: #fff;
+  font-weight: 600;
+}
+
+.solutions .frame {
+  width: 100%;
+  padding-inline: 0.75rem;
+}
+
+.solutions h2 {
+  font-size: 1.9rem;
+}
+
+.process h2 {
+  color: #2de4ff;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+}
+
+.cardList,
+.bubbleList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.55s ease, filter 0.55s ease;
+}
+
+.card img {
+  width: 100% !important;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  filter: brightness(1.08);
+}
+
+.trust {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-height: 100svh;
+  padding: 4.5rem 0 3rem;
+}
+
+.trust h2 {
+  position: relative;
+  z-index: 1;
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.founder {
+  text-align: center;
+}
+
+.portrait {
+  width: min(100%, 22rem);
+  margin: 0 auto;
+}
+
+.founder h2 {
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.founder h2 + p {
+  margin-top: 1.35rem;
+}
+
+.name {
+  margin: 0.75rem 0 0;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.social {
+  background: #000;
+}
+
+.social .frame {
+  text-align: center;
+}
+
+.social h2 {
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.socialLink {
+  display: inline-flex;
+  color: #fff;
+}
+
+.socialRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.75rem;
+  margin-top: 1.75rem;
+}
+
+.socialLink svg {
+  width: 6.5rem;
+  height: 6.5rem;
+}
