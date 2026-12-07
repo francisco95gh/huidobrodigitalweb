@@ -57,10 +57,11 @@ export function TrustReel({ sources, large = false }: { sources: string[]; large
 
     const layout = () => {
       const availW = reel.clientWidth;
-      const availH = Math.max(reel.clientHeight, large ? 520 : 280);
+      const measured = reel.clientHeight;
+      const availH = measured > 80 ? measured : large ? 680 : 440;
       const height = large
-        ? Math.min(availH * 0.98, availW * 0.5)
-        : Math.min(availH * 0.72, availW * 0.7);
+        ? Math.min(availH * 0.96, availW * 0.64)
+        : Math.min(availH * 0.94, availW * 0.9);
       const width = height * FRAME;
       cards.forEach((card, index) => {
         const crop = CROPS[index % CROPS.length];

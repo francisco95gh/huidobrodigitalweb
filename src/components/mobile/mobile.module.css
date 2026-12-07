@@ -104,6 +104,18 @@
   max-width: 22rem;
 }
 
+.heroVideo {
+  display: block;
+  flex: none;
+  width: auto;
+  height: min(28svh, 220px);
+  max-width: 72%;
+  margin: 1.5rem auto 0;
+  object-fit: contain;
+  background: transparent;
+  pointer-events: none;
+}
+
 .background {
   position: absolute;
   inset: 0;

@@ -21,6 +21,12 @@ export function MobileHero() {
           <CalendarIcon className={styles.icon} />
           Agenda una reunión conmigo
         </CtaButton>
+        <SectionCanvas
+          src={site.hero.video}
+          className={styles.heroVideo}
+          type="video/webm"
+          {...reveal(4)}
+        />
       </div>
     </section>
   );
