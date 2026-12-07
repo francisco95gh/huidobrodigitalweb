@@ -17,9 +17,9 @@ export function MobileSite() {
       <MobileHeader />
       <main>
         <MobileHero />
+        <MobileTrust />
         <MobileSolutions />
         <MobileProcess />
-        <MobileTrust />
         <MobileFounder />
         <MobileSocial />
       </main>

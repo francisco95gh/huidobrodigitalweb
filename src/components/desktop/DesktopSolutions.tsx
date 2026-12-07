@@ -1,23 +1,15 @@
-import Image from "next/image";
 import { sectionDomId } from "@/config/links";
 import { site } from "@/content/site";
 import { ContainedImage } from "@/components/shared/ContainedImage";
 import { ProductDetail } from "@/components/shared/ProductDetail";
+import { SectionCanvas } from "@/components/shared/SectionCanvas";
 import { reveal } from "@/components/shared/reveal";
 import styles from "./desktop.module.css";
 
 export function DesktopSolutions() {
   return (
     <section id={sectionDomId("d", "soluciones")} className={`${styles.section} ${styles.solutions}`}>
-      <Image
-        src={site.background.src}
-        alt=""
-        fill
-        unoptimized
-        sizes="100vw"
-        className={styles.background}
-        style={{ objectFit: "cover" }}
-      />
+      <SectionCanvas src={site.canvas.desktop} />
       <div className={styles.frame}>
       <div className={styles.center}>
         <p className={styles.eyebrow} {...reveal(0)}>{site.solutions.eyebrow}</p>

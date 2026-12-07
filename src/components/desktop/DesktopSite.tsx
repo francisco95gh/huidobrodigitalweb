@@ -17,9 +17,9 @@ export function DesktopSite() {
       <DesktopHeader />
       <main>
         <DesktopHero />
+        <DesktopTrust />
         <DesktopSolutions />
         <DesktopProcess />
-        <DesktopTrust />
         <DesktopFounder />
         <DesktopSocial />
       </main>
