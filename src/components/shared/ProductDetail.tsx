@@ -8,6 +8,8 @@ const PHONE = "56979760958";
 
 type ProductDetailProps = {
   detail: string;
+  detailWidth: number;
+  detailHeight: number;
   product: string;
   price: string;
   label: string;
@@ -21,7 +23,16 @@ function quote(product: string, price: string) {
   );
 }
 
-export function ProductDetail({ detail, product, price, label, className, children }: ProductDetailProps) {
+export function ProductDetail({
+  detail,
+  detailWidth,
+  detailHeight,
+  product,
+  price,
+  label,
+  className,
+  children,
+}: ProductDetailProps) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -57,7 +68,7 @@ export function ProductDetail({ detail, product, price, label, className, childr
                 onClick={keep}
               >
                 <button type="button" className="product-close" aria-label="Cerrar" autoFocus onClick={close} />
-                <Image src={detail} alt={product} width={1000} height={1360} unoptimized />
+                <Image src={detail} alt={product} width={detailWidth} height={detailHeight} unoptimized />
                 <a
                   className="product-wa"
                   href={`https://wa.me/${PHONE}?text=${quote(product, price)}`}

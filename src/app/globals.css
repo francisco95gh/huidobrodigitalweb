@@ -296,7 +296,7 @@ body {
 
 .product-panel {
   position: relative;
-  width: min(92vw, calc((100vh - 2.5rem) * 1000 / 1360), 48rem);
+  width: min(92vw, calc((100vh - 2.5rem) * 1046 / 1503), 48rem);
   margin: auto;
   line-height: 0;
 }
@@ -324,10 +324,10 @@ body {
 }
 
 .product-wa {
-  left: 11.2%;
-  top: 81.5%;
-  width: 77.6%;
-  height: 5.6%;
+  left: 8%;
+  top: 80.6%;
+  width: 84%;
+  height: 10%;
 }
 
 .product-close:focus-visible,

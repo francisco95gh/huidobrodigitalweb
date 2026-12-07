@@ -17,6 +17,8 @@ export function MobileSolutions() {
           <div key={item.id} {...reveal(index + 2)}>
           <ProductDetail
             detail={item.detail}
+            detailWidth={item.detailWidth}
+            detailHeight={item.detailHeight}
             product={item.product}
             price={item.price}
             label={item.alt}
