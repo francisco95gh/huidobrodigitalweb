@@ -86,10 +86,60 @@ body {
   transition: transform 0.55s ease, filter 0.55s ease;
 }
 
+button.bubble {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
 .bubble:hover .float {
   animation: none;
   transform: translateY(-6px);
   filter: brightness(1.08);
+}
+
+.process-panel {
+  position: relative;
+  width: min(92vw, calc((100vh - 2.5rem) * 1068 / 1473), 42rem);
+  margin: auto;
+  line-height: 0;
+}
+
+.process-panel img {
+  width: 100%;
+  height: auto;
+}
+
+.process-close {
+  position: absolute;
+  top: 3.4%;
+  right: 4.5%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 40%);
+  border-radius: 999px;
+  color: #fff;
+  background: rgb(4 12 28 / 72%);
+  cursor: pointer;
+}
+
+.process-close svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.process-close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 @keyframes float {
@@ -341,7 +391,8 @@ body {
     padding: 0.75rem;
   }
 
-  .product-panel {
+  .product-panel,
+  .process-panel {
     width: 100%;
   }
 }
