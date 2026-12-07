@@ -221,7 +221,7 @@
 .card img {
   width: 100% !important;
   height: auto;
-  aspect-ratio: 556 / 651;
+  aspect-ratio: 1 / 1;
   object-fit: contain;
   object-position: center bottom;
 }
