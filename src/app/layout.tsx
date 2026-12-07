@@ -10,7 +10,7 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const siteUrl = "https://huidobrodigital.cl";
+const siteUrl = "https://www.huidobrodigital.cl";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
